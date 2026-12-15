@@ -49,6 +49,7 @@
     code {
       font-family: ui-monospace, "SF Mono", Menlo, monospace;
       font-size: 0.86em; background: var(--rule); padding: 1px 5px; border-radius: 4px;
+      white-space: pre-wrap;
     }
     footer {
       margin-top: 56px; padding-top: 16px; border-top: 1px solid var(--rule);
@@ -83,6 +84,13 @@
   <li>Tap any note to read it in full.</li>
   <li>Switch to <strong>All Group Notes</strong> to see everyone's notes on the same map.</li>
 </ul>
+<p><strong>Can a note have branches of its own?</strong> Yes. In the note, start a line with a dash and a space (<code>- </code>) and that point becomes a branch off the note on the map. Indent a line under it to branch off that point in turn:</p>
+<ul>
+  <li><code>- retreats to the woods</code></li>
+  <li><code>- builds a bunker</code></li>
+  <li><code>    - for the end of the world, or to hide?</code></li>
+</ul>
+<p>Any other lines are kept as part of the note, and show when you tap it.</p>
 <p><strong>Can anyone see my notes while I'm writing them?</strong> No. Notes are private until you tap <strong>Share with Group</strong>. The label beside that button tells you where you stand:</p>
 <ul>
   <li><strong>Private Draft</strong>: nobody else has seen anything.</li>
